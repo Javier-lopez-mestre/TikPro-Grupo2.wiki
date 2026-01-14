@@ -1,4 +1,4 @@
-<html><head></head><body><h2>1. Look &amp; Feel</h2><h3>### 🎨 Paleta de colores
+<html><head></head><body><h2>1. Look &amp; Feel</h2><h3> 🎨 Paleta de colores
 
 | Color              | Código HEX | Uso en la aplicación |
 |--------------------|------------|----------------------|
