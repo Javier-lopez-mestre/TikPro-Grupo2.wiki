@@ -11,3 +11,8 @@
 - [Objetivo visual](#-objetivo-del-look--feel)
 
 ---
+
+<small>
+📘 Documentación interna del proyecto  
+Actualizada para mantener coherencia visual y funcional.
+</small>
