@@ -3,8 +3,8 @@
 | Color              | Código HEX | Uso en la aplicación |
 |--------------------|------------|----------------------|
 | **Azul principal** | `#1f3c88`  | Botones principales, títulos y foco en inputs |
-| **Azul secundario**| `#4e9af1`  | Hover de botones, gradientes y acciones secundarias |
-| **Azul oscuro**    | `#0f2027`  | Fondo principal (gradient background) |
+| **Azul secundario**| `#4e9af1`  | Hover de botones, acciones secundarias |
+| **Azul oscuro**    | `#0f2027`  | Fondo principal (background) |
 | **Gris neutro**    | `#555555`  | Labels y texto secundario |
 | **Rojo error**     | `#c0392b`  | Mensajes de error y alertas |
 
