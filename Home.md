@@ -1,3 +1,13 @@
+
+
+## 🚀 Presentación del proyecto
+
+Este proyecto es una **plataforma tipo Tinder para proyectos** que permite descubrir ideas y personas de forma rápida y sencilla.  
+Los usuarios pueden explorar proyectos, mostrar interés y hacer match para empezar a colaborar.
+
+El objetivo es **facilitar la creación de equipos** y conectar personas con intereses similares, sin procesos largos ni complicados.  
+La plataforma apuesta por una experiencia **intuitiva, visual y directa**, pensada para centrarse en lo importante: crear proyectos juntos.
+
 <html><head></head><body><h2>1. Look &amp; Feel</h2><h3> 🎨 Paleta de colores
 
 | Color              | Código HEX | Uso en la aplicación |
