@@ -1,7 +1,7 @@
 <html><head></head><body><h2>1. Look &amp; Feel</h2><h3>🎨 Paleta de colores (5 colores)</h3>
 Color | Código HEX | Uso en la aplicación
 -- | -- | --
-Azul principal | #1f3c88 | Botones principales, títulos, foco en inputs
+Azul principal | #1f3c88 | Botones principales, títulos, foco en inputs</br>
 Azul secundario | #4e9af1 | Hover de botones, gradientes, acciones secundarias
 Azul oscuro | #0f2027 | Fondo principal (gradient background)
 Gris neutro | #555555 | Labels, texto secundario
