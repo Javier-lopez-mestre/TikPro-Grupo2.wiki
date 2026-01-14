@@ -1,10 +1,12 @@
-<html><head></head><body><h2>1. Look &amp; Feel</h2><h3>🎨 Paleta de colores (5 colores)</h3>
-Color | Código HEX | Uso en la aplicación
--- | -- | --
-Azul principal | #1f3c88 | Botones principales, títulos, foco en inputs</br>
-Azul secundario | #4e9af1 | Hover de botones, gradientes, acciones secundarias
-Azul oscuro | #0f2027 | Fondo principal (gradient background)
-Gris neutro | #555555 | Labels, texto secundario
-Rojo error | #c0392b | Mensajes de error y alertas
+<html><head></head><body><h2>1. Look &amp; Feel</h2><h3>### 🎨 Paleta de colores
+
+| Color              | Código HEX | Uso en la aplicación |
+|--------------------|------------|----------------------|
+| **Azul principal** | `#1f3c88`  | Botones principales, títulos y foco en inputs |
+| **Azul secundario**| `#4e9af1`  | Hover de botones, gradientes y acciones secundarias |
+| **Azul oscuro**    | `#0f2027`  | Fondo principal (gradient background) |
+| **Gris neutro**    | `#555555`  | Labels y texto secundario |
+| **Rojo error**     | `#c0392b`  | Mensajes de error y alertas |
+
 
 <p><strong>Criterio:</strong><br>Paleta basada en tonos azules para transmitir seguridad, profesionalidad y coherencia visual. El rojo se reserva exclusivamente para errores.</p><hr><h3>🔤 Tipografías (2 fonts)</h3><h4>Font principal</h4><p><strong>Segoe UI</strong><br>Uso:</p><ul><li><p>Texto general</p></li><li><p>Formularios</p></li><li><p>Títulos y botones</p></li></ul><p>Motivo: Tipografía moderna, limpia y muy legible en entornos web.</p><hr><h4>Font secundaria</h4><p><strong>Tahoma</strong><br>Uso:</p><ul><li><p>Labels</p></li><li><p>Textos secundarios</p></li><li><p>Mensajes informativos</p></li></ul><p>Motivo: Buena legibilidad en tamaños pequeños y alta compatibilidad.</p><hr><h3>🎯 Objetivo del Look &amp; Feel</h3><p>Definir una interfaz:</p><ul><li><p>Moderna y profesional</p></li><li><p>Visualmente coherente</p></li><li><p>Clara y fácil de usar</p></li><li><p>Consistente en todas las pantallas de la aplicación</p></li></ul></body></html>
